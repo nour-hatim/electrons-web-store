@@ -1,0 +1,97 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8dacd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Container for the forms */
+.form-container {
+    background-color: #ecdbcb;
+    padding: 40px;
+    border-radius: 80px;
+    box-shadow: 0 0 10px #543a35;
+    width: 300px;
+}
+
+/* Form Toggle Buttons */
+.form-toggle {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.form-toggle button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    background-color: #e8dacd;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.form-toggle button:hover {
+    background-color: #543a35;
+    color: #e8dacd;
+}
+
+.form-toggle button.active {
+    background-color: #543a35;
+    color: #e8dacd;
+}
+
+/* Forms */
+form {
+    display: none;
+}
+
+form.active {
+    display: block;
+}
+
+form h2 {
+    margin-bottom: 20px;
+    color:#543a35;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    box-sizing: border-box;
+}
+
+form button {
+    width: 100%;
+    padding: 10px;
+    background-color:#543a35;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color:#543a35;
+}
+
+form p {
+    text-align: center;
+}
+
+form p a {
+    color: #543a35;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+form p a:hover {
+    text-decoration: underline;
+}
